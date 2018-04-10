@@ -4,12 +4,9 @@
 通过homebrew安装，命令如下:
 ```
 brew install rabbitmq  # 安装
-
 brew services start rabbitmq  # 开启服务
-
 brew services stop rabbitmq  # 关闭服务
 ```
-
 管理页面:`http://localhost:15672`
 默认账号密码:`账号:guest  密码:guest`
 
